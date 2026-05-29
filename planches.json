@@ -1,0 +1,4 @@
+{
+  "_commentaire": "Fallback hors-ligne uniquement. La source réelle est Firebase (réglée dans l'app). À la 1re connexion en ligne, le catalogue Firebase est mis en cache localement pour l'offline. Laisse ce fichier tel quel.",
+  "niveaux": []
+}
